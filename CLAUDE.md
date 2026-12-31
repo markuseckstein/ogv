@@ -21,6 +21,10 @@ Static website for OGV Pattenhofen-Altenthann e.V. (a German fruit and garden as
 
 There are no tests configured.
 
+## Update Astro
+
+run `npx @astrojs/upgrade`
+
 ## Architecture
 
 **Framework:** Astro 5.0 with file-based routing. Zero client-side JavaScript shipped.

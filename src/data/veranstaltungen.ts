@@ -21,6 +21,10 @@ export const veranstaltungen: Veranstaltung[] = [
     titel: 'Vereinsabend, 19:00 Uhr, im Gasthaus „Weißes Kreuz"',
   },
   {
+    datum: "22.07.2027",
+    titel: "Mostersitzung, 19:00 Uhr"
+  },
+  {
     datum: "28.08.2027",
     titel: "Obstbaumversteigerung, 14:00 Uhr",
   },
